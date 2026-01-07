@@ -15,8 +15,6 @@
 
 - 🤝 I’m looking for **the company in St. Petersburg that I can help with my skills and in return I will get a team of professionals**
 
-- 👨‍💻 All of my projects are available at [https://github.com/Evgenij-Nekrasov](https://github.com/Evgenij-Nekrasov)
-
 - 💬 Ask me about **everything that is in frontend development**
 
 - 📫 How to reach me **nekrasovevgenij3@gmail.com**
