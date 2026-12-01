@@ -1,5 +1,7 @@
 ## Hi, I'm Evgeny
 
+<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
 Software engineer, frontend and fullstack: React, TypeScript, Node.js.
 
 - **Now:** tech lead at an AI startup, building an AI-assisted app builder: a React / Next.js editor, an LLM generation pipeline and export to ready Expo / React Native projects.
