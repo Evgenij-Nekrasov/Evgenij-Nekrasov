@@ -1,7 +1,7 @@
 ## Hi, I'm Evgeny
 
 Software engineer, frontend and fullstack: React, TypeScript, Node.js.
-<img align="right" width="380" alt="Animated banner" src="https://github.com/Evgenij-Nekrasov/Task---loading-by-scrolling/assets/137310332/b49b5d1f-92b1-4c4a-aa2b-704f2ff85548">
+<img align="right" width="680" alt="Animated banner" src="https://github.com/Evgenij-Nekrasov/Task---loading-by-scrolling/assets/137310332/b49b5d1f-92b1-4c4a-aa2b-704f2ff85548">
 
 - **Now:** tech lead at an AI startup, building an AI-assisted app builder: a React / Next.js editor, an LLM generation pipeline and export to ready Expo / React Native projects.
 - **What I care about:** LLM output you can measure (automated quality exams for generated apps, replays of saved generations without calling the model), fast and accessible UIs, CI that deploys exactly what it verified.
